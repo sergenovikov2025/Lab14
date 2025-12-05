@@ -1,0 +1,3 @@
+C:/Users/hetze/Desktop/CSC216/Labs/Repo/Lab14/build/CMakeFiles/lab14.dir
+C:/Users/hetze/Desktop/CSC216/Labs/Repo/Lab14/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/hetze/Desktop/CSC216/Labs/Repo/Lab14/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\hetze\Desktop\CSC216\Labs\Repo\Lab14\Compression.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\hetze\Desktop\CSC216\Labs\Repo\Lab14\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B7DB01F5-19F9-3289-8715-3F313861F7FB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
